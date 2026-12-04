@@ -1,0 +1,12 @@
+.venv
+.venv312
+downloads
+vector_db
+.env
+app.py
+main.py
+test.py
+core
+tests
+utlis
+requirements.txt
